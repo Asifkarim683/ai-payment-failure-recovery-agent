@@ -1579,6 +1579,7 @@ async function callGemini(prompt, options = {}) {
       const response = await fetch(url, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
+        signal: AbortSignal.timeout(15e3),
         body: JSON.stringify(payload)
       });
       if (!response.ok) {
