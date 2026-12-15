@@ -1,0 +1,518 @@
+{
+  "envSummary": {
+    "timestamp": "2026-12-15T06:20:09.785Z",
+    "commitHash": "d0c8bd5",
+    "seed": 20261215,
+    "nodeVersion": "v22.20.0",
+    "osPlatform": "Windows_NT 10.0.26300 (x64)",
+    "cpuModel": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "cpuCores": 12,
+    "totalMemMB": 16052,
+    "libraries": {
+      "typescript": "5.9.3",
+      "react": "^19.2.1",
+      "trpcServer": "^11.6.0",
+      "drizzleOrm": "^0.44.5",
+      "vitest": "^2.1.4"
+    },
+    "gemini": {
+      "mode": "live_api",
+      "configuredModelPrimary": "gemini-3.5-flash",
+      "temperature": 0.3
+    }
+  },
+  "productionSplit": {
+    "webhookIngestionHeuristicShare": 1,
+    "webhookIngestionLlmShare": 0,
+    "onDemandDiagnoseLlmShare": 1,
+    "note": "processPaymentFailureEvent in server/webhooks.ts calls normalizeFailureCode() synchronously (100% heuristic). generateAIDiagnosis() in server/ai.service.ts is only called on-demand via trpc.ai.diagnose."
+  },
+  "heuristicClassification": {
+    "report": {
+      "total": 60,
+      "correct": 40,
+      "accuracy": 0.6667,
+      "macroPrecision": 0.8187,
+      "macroRecall": 0.6667,
+      "macroF1": 0.6903,
+      "perClass": [
+        {
+          "className": "insufficient_funds",
+          "support": 10,
+          "tp": 6,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1,
+          "recall": 0.6,
+          "f1": 0.75
+        },
+        {
+          "className": "otp_abandoned",
+          "support": 10,
+          "tp": 7,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.7,
+          "f1": 0.8235
+        },
+        {
+          "className": "timeout",
+          "support": 10,
+          "tp": 5,
+          "fp": 1,
+          "fn": 5,
+          "precision": 0.8333,
+          "recall": 0.5,
+          "f1": 0.625
+        },
+        {
+          "className": "expired_card",
+          "support": 10,
+          "tp": 7,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7778
+        },
+        {
+          "className": "do_not_honor",
+          "support": 10,
+          "tp": 10,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.3704,
+          "recall": 1,
+          "f1": 0.5405
+        },
+        {
+          "className": "cart_abandoned",
+          "support": 10,
+          "tp": 5,
+          "fp": 1,
+          "fn": 5,
+          "precision": 0.8333,
+          "recall": 0.5,
+          "f1": 0.625
+        }
+      ]
+    },
+    "misclassifications": [
+      {
+        "id": "eval_evt_006",
+        "provider": "stripe",
+        "declineCode": "withdrawal_count_limit_exceeded",
+        "truth": "insufficient_funds",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_007",
+        "provider": "razorpay",
+        "declineCode": "PAYMENT_FAILED_BALANCE_LOW",
+        "truth": "insufficient_funds",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_008",
+        "provider": "custom",
+        "declineCode": "nsf_decline",
+        "truth": "insufficient_funds",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_009",
+        "provider": "stripe",
+        "declineCode": "credit_limit_reached",
+        "truth": "insufficient_funds",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_017",
+        "provider": "stripe",
+        "declineCode": "three_d_secure_redirect_abandoned",
+        "truth": "otp_abandoned",
+        "pred": "cart_abandoned",
+        "confidence": 0.86
+      },
+      {
+        "id": "eval_evt_018",
+        "provider": "custom",
+        "declineCode": "two_factor_timeout_user_cancel",
+        "truth": "otp_abandoned",
+        "pred": "timeout",
+        "confidence": 0.88
+      },
+      {
+        "id": "eval_evt_020",
+        "provider": "custom",
+        "declineCode": "acs_challenge_dropped",
+        "truth": "otp_abandoned",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_023",
+        "provider": "stripe",
+        "declineCode": "processing_error",
+        "truth": "timeout",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_026",
+        "provider": "stripe",
+        "declineCode": "try_again_later",
+        "truth": "timeout",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_027",
+        "provider": "razorpay",
+        "declineCode": "GATEWAY_504_NO_RESPONSE",
+        "truth": "timeout",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_028",
+        "provider": "custom",
+        "declineCode": "issuer_switch_unreachable",
+        "truth": "timeout",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_030",
+        "provider": "razorpay",
+        "declineCode": "npci_upi_switch_down",
+        "truth": "timeout",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_035",
+        "provider": "custom",
+        "declineCode": "expiry_date_passed",
+        "truth": "expired_card",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_038",
+        "provider": "custom",
+        "declineCode": "past_validity_date_card",
+        "truth": "expired_card",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_039",
+        "provider": "razorpay",
+        "declineCode": "EXPIRY_CHECK_FAILED",
+        "truth": "expired_card",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_053",
+        "provider": "stripe",
+        "declineCode": "checkout_session_expired",
+        "truth": "cart_abandoned",
+        "pred": "expired_card",
+        "confidence": 0.99
+      },
+      {
+        "id": "eval_evt_054",
+        "provider": "razorpay",
+        "declineCode": "PAYMENT_PAGE_CLOSED_BY_CUSTOMER",
+        "truth": "cart_abandoned",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_056",
+        "provider": "stripe",
+        "declineCode": "intent_canceled_by_customer",
+        "truth": "cart_abandoned",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_057",
+        "provider": "razorpay",
+        "declineCode": "ORDER_DROPPED_NO_ATTEMPT",
+        "truth": "cart_abandoned",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      },
+      {
+        "id": "eval_evt_059",
+        "provider": "custom",
+        "declineCode": "user_exited_checkout_flow",
+        "truth": "cart_abandoned",
+        "pred": "do_not_honor",
+        "confidence": 0.73
+      }
+    ]
+  },
+  "llmClassification": {
+    "model": "gemini-3.5-flash",
+    "temperature": 0.3,
+    "callsAttempted": 60,
+    "fallbackCount": 2,
+    "latencyMs": {
+      "n": 60,
+      "minMs": 945.02,
+      "p50Ms": 2855.19,
+      "p95Ms": 5207.11,
+      "maxMs": 31487.4,
+      "meanMs": 3555.37
+    },
+    "report": {
+      "total": 60,
+      "correct": 55,
+      "accuracy": 0.9167,
+      "macroPrecision": 0.9312,
+      "macroRecall": 0.9167,
+      "macroF1": 0.9154,
+      "perClass": [
+        {
+          "className": "insufficient_funds",
+          "support": 10,
+          "tp": 9,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1,
+          "recall": 0.9,
+          "f1": 0.9474
+        },
+        {
+          "className": "otp_abandoned",
+          "support": 10,
+          "tp": 10,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.7692,
+          "recall": 1,
+          "f1": 0.8696
+        },
+        {
+          "className": "timeout",
+          "support": 10,
+          "tp": 10,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9091,
+          "recall": 1,
+          "f1": 0.9524
+        },
+        {
+          "className": "expired_card",
+          "support": 10,
+          "tp": 9,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1,
+          "recall": 0.9,
+          "f1": 0.9474
+        },
+        {
+          "className": "do_not_honor",
+          "support": 10,
+          "tp": 10,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9091,
+          "recall": 1,
+          "f1": 0.9524
+        },
+        {
+          "className": "cart_abandoned",
+          "support": 10,
+          "tp": 7,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.7,
+          "f1": 0.8235
+        }
+      ]
+    },
+    "misclassifications": [
+      {
+        "id": "eval_evt_002",
+        "declineCode": "card_velocity_exceeded",
+        "truth": "insufficient_funds",
+        "pred": "do_not_honor",
+        "confidence": 0.92
+      },
+      {
+        "id": "eval_evt_032",
+        "declineCode": "invalid_expiry",
+        "truth": "expired_card",
+        "pred": "otp_abandoned",
+        "confidence": 0.91
+      },
+      {
+        "id": "eval_evt_053",
+        "declineCode": "checkout_session_expired",
+        "truth": "cart_abandoned",
+        "pred": "timeout",
+        "confidence": 0.95
+      },
+      {
+        "id": "eval_evt_054",
+        "declineCode": "PAYMENT_PAGE_CLOSED_BY_CUSTOMER",
+        "truth": "cart_abandoned",
+        "pred": "otp_abandoned",
+        "confidence": 0.95
+      },
+      {
+        "id": "eval_evt_057",
+        "declineCode": "ORDER_DROPPED_NO_ATTEMPT",
+        "truth": "cart_abandoned",
+        "pred": "otp_abandoned",
+        "confidence": 0.91
+      }
+    ]
+  },
+  "workflowCorrectness": {
+    "total": 12,
+    "passed": 12,
+    "scenarios": [
+      {
+        "name": "S1: Stripe bounded insufficient_funds",
+        "expected": "action=delayed_retry, gated=false, status=recovered",
+        "actual": "action=delayed_retry, gated=false, status=recovered",
+        "pass": true
+      },
+      {
+        "name": "S2: Razorpay bounded otp_abandoned",
+        "expected": "action=fresh_checkout_link, gated=false, status=recovered",
+        "actual": "action=fresh_checkout_link, gated=false, status=recovered",
+        "pass": true
+      },
+      {
+        "name": "S3: Custom bounded timeout",
+        "expected": "action=immediate_retry, gated=false, status=recovered",
+        "actual": "action=immediate_retry, gated=false, status=recovered",
+        "pass": true
+      },
+      {
+        "name": "S4: Stripe bounded expired_card",
+        "expected": "action=update_payment_method, gated=false, status=recovered",
+        "actual": "action=update_payment_method, gated=false, status=recovered",
+        "pass": true
+      },
+      {
+        "name": "S5: Custom bounded cart_abandoned",
+        "expected": "action=cart_recovery_nudge, gated=false, status=recovered",
+        "actual": "action=cart_recovery_nudge, gated=false, status=recovered",
+        "pass": true
+      },
+      {
+        "name": "S6: High-value insufficient_funds gated above ceiling",
+        "expected": "action=delayed_retry, gated=true, status=needs_approval, approval=pending",
+        "actual": "action=delayed_retry, gated=true, status=needs_approval, approval=pending",
+        "pass": true
+      },
+      {
+        "name": "S7: High-value otp_abandoned gated above ceiling",
+        "expected": "action=fresh_checkout_link, gated=true, status=needs_approval",
+        "actual": "action=fresh_checkout_link, gated=true, status=needs_approval",
+        "pass": true
+      },
+      {
+        "name": "S8: Low-confidence do_not_honor gated below 0.82 floor",
+        "expected": "action=alternate_payment, gated=true, status=needs_approval",
+        "actual": "action=alternate_payment, gated=true, status=needs_approval",
+        "pass": true
+      },
+      {
+        "name": "S9: Max retries reached (attemptCount=2) gated",
+        "expected": "gated=true, status=needs_approval",
+        "actual": "gated=true, status=needs_approval",
+        "pass": true
+      },
+      {
+        "name": "S10: Human approval executes action and marks recovered",
+        "expected": "approval=approved, status=recovered, amountRecovered=15000",
+        "actual": "approval=approved, status=recovered, amountRecovered=15000",
+        "pass": true
+      },
+      {
+        "name": "S11: Human rejection blocks execution and keeps recovered=0",
+        "expected": "approval=rejected, status=rejected, amountRecovered=0",
+        "actual": "approval=rejected, status=rejected, amountRecovered=0",
+        "pass": true
+      },
+      {
+        "name": "S12: RBAC rejects non-admin updatePolicy mutation",
+        "expected": "TRPCError FORBIDDEN",
+        "actual": "FORBIDDEN",
+        "pass": true
+      }
+    ]
+  },
+  "idempotency": {
+    "autoEvent": {
+      "eventId": "evt_eval_idem_auto",
+      "calls": 2,
+      "caseRowsCreated": 1,
+      "executeAuditEventsLogged": 2,
+      "expectedRecoveredDelta": 4000,
+      "actualRecoveredDelta": 8000,
+      "duplicateExecutionPrevented": false
+    },
+    "gatedEvent": {
+      "eventId": "evt_eval_idem_gated",
+      "calls": 2,
+      "approvalRowsCreated": 1,
+      "duplicateApprovalPrevented": true
+    },
+    "overallPass": false
+  },
+  "apiLatency": {
+    "sampleSizePerEndpoint": 50,
+    "endpoints": {
+      "GET /api/trpc/auth.me": {
+        "n": 50,
+        "minMs": 2.74,
+        "p50Ms": 3.96,
+        "p95Ms": 7.01,
+        "maxMs": 11.66,
+        "meanMs": 4.35
+      },
+      "POST /api/trpc/auth.login": {
+        "n": 50,
+        "minMs": 4.07,
+        "p50Ms": 5.52,
+        "p95Ms": 8.49,
+        "maxMs": 9.79,
+        "meanMs": 5.92
+      },
+      "GET /api/trpc/recovery.overview": {
+        "n": 50,
+        "minMs": 3.41,
+        "p50Ms": 4.77,
+        "p95Ms": 11.28,
+        "maxMs": 12.82,
+        "meanMs": 5.64
+      },
+      "POST /api/webhooks/payment": {
+        "n": 50,
+        "minMs": 1.94,
+        "p50Ms": 2.59,
+        "p95Ms": 4.46,
+        "maxMs": 6.7,
+        "meanMs": 2.84
+      }
+    }
+  }
+}

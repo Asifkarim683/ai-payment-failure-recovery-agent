@@ -1,0 +1,4 @@
+﻿
+> payment-recovery-agent@1.0.0 check D:\SELF\Payment Recovery Agent\payment-recovery-agent
+> tsc --noEmit
+

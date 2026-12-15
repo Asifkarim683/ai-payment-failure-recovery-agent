@@ -1,0 +1,10 @@
+﻿
+> payment-recovery-agent@1.0.0 dev D:\SELF\Payment Recovery Agent\payment-recovery-agent
+> cross-env NODE_ENV=development tsx watch server/_core/index.ts
+
+[OAuth] Initialized with baseURL: 
+[OAuth] ERROR: OAUTH_SERVER_URL is not configured! Set OAUTH_SERVER_URL environment variable.
+Server running on http://localhost:3000/
+
+HTTP GET http://localhost:3000/login => 200
+

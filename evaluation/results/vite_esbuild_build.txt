@@ -1,0 +1,33 @@
+﻿
+> payment-recovery-agent@1.0.0 build D:\SELF\Payment Recovery Agent\payment-recovery-agent
+> vite build && esbuild server/_core/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist && esbuild server/vercel.ts --platform=node --packages=external --bundle --format=esm --outfile=api/index.js
+
+[36mvite v7.1.9 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 1780 modules transformed.
+rendering chunks...
+computing gzip size...
+[2m../dist/public/[22m[32mindex.html                 [39m[1m[2m  0.78 kB[22m[1m[22m[2m │ gzip:   0.44 kB[22m
+[2m../dist/public/[22m[35massets/index-Bea-940v.css  [39m[1m[2m140.16 kB[22m[1m[22m[2m │ gzip:  23.90 kB[22m
+[2m../dist/public/[22m[36massets/index-Dkoqc6i2.js   [39m[1m[33m989.42 kB[39m[22m[2m │ gzip: 241.78 kB[22m
+cmd : [33m
+At line:1 char:376
++ ... n/results/vitest_run.txt"; cmd /c "npx --yes pnpm build" 2>&1 | Out-F ...
++                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: 
+https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 5.26s[39m
+
+  dist\index.js  79.9kb
+
+Done in 219ms
+
+  api\index.js  76.2kb
+
+Done in 22ms

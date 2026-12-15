@@ -1,0 +1,128 @@
+﻿[OAuth] Initialized with baseURL: 
+node.exe : [OAuth] ERROR: OAUTH_SERVER_URL is not configured! Set OAUTH_SERVER_URL environment variable.
+At D:\SELF\Payment Recovery Agent\payment-recovery-agent\node_modules\.bin\tsx.ps1:36 char:5
++     & "node$exe"  "$basedir/../.pnpm/tsx@4.20.6/node_modules/tsx/dist ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([OAuth] ERROR: ...nment variable.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+=== Recoverly.ai Genuine Evaluation ===
+Commit: d0c8bd5 | Date: 2026-12-15T06:27:51.175Z | Seed: 20261215
+Dataset: 60 synthetic events (6 classes x 10)
+
+[1] Heuristic Classifier (webhooks.ts ingestion = 100% heuristic): 40/60 (66.67%)
+
+[2] LLM Classifier skipped (--offline).
+
+[3] Workflow Correctness: 12/12 scripted scenarios passed
+
+[4] Idempotency Test: FAIL (auto execute events=2, recoveredDelta=8000 vs expected 4000; gated approvals=1)
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+[Auth] Missing session cookie
+
+[5] Local API Latency (N=50 requests per endpoint):
+    GET /api/trpc/auth.me: p50=1.48ms, p95=3.65ms, max=5.06ms
+    POST /api/trpc/auth.login: p50=2.12ms, p95=3.46ms, max=5.72ms
+    GET /api/trpc/recovery.overview: p50=1.91ms, p95=3.51ms, max=3.71ms
+    POST /api/webhooks/payment: p50=1.08ms, p95=2.01ms, max=2.75ms
+
+Saved raw evaluation output to D:\SELF\Payment Recovery Agent\payment-recovery-agent\evaluation\results\eval_summary.json

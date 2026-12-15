@@ -1,0 +1,9 @@
+﻿cmd : [31m[7m[31m MISSING DEPENDENCY [31m[27m Cannot find dependency '@vitest/coverage-v8'
+At line:1 char:182
++ ... ery-agent"; cmd /c "npx --yes pnpm exec vitest run --coverage" 2>&1 | ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([31m[7m[31m ...st/coverage-v8':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[39m

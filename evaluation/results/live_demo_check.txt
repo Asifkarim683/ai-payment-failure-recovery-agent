@@ -1,0 +1,27 @@
+﻿=== LIVE DEMO EVALUATION (2026-12-15T11:32:55.9200470+05:30) ===
+Target: https://payment-recovery-agent-three.vercel.app
+GET / [COLD/FIRST] => curl(code|total_s|ttfb_s|bytes)=200|2.343871|2.327723|775
+GET / [WARM-1] => curl(code|total_s|ttfb_s|bytes)=200|0.969865|0.969785|775
+GET / [WARM-2] => curl(code|total_s|ttfb_s|bytes)=200|1.009279|1.009165|775
+GET / [WARM-3] => curl(code|total_s|ttfb_s|bytes)=200|0.719241|0.719151|775
+GET /login [COLD/FIRST] => curl(code|total_s|ttfb_s|bytes)=200|1.239787|1.239659|775
+GET /login [WARM-1] => curl(code|total_s|ttfb_s|bytes)=200|0.506019|0.505925|775
+GET /login [WARM-2] => curl(code|total_s|ttfb_s|bytes)=200|0.729267|0.729149|775
+GET /login [WARM-3] => curl(code|total_s|ttfb_s|bytes)=200|0.884335|0.884237|775
+GET /api/trpc/auth.me [COLD/FIRST] => curl(code|total_s|ttfb_s|bytes)=200|2.842284|2.838784|33
+GET /api/trpc/auth.me [WARM-1] => curl(code|total_s|ttfb_s|bytes)=200|0.651914|0.651784|33
+GET /api/trpc/auth.me [WARM-2] => curl(code|total_s|ttfb_s|bytes)=200|0.674216|0.674098|33
+GET /api/trpc/auth.me [WARM-3] => curl(code|total_s|ttfb_s|bytes)=200|0.730640|0.730505|33
+
+--- Unauthenticated /api/trpc/recovery.overview ---
+{"error":{"json":{"message":"Please login (10001)","code":-32001,"data":{"code":"UNAUTHORIZED","httpStatus":401,"path":"recovery.overview"}}}} HTTP_CODE:401
+
+--- POST /api/trpc/auth.login (eren@recoverly.io) ---
+<!DOCTYPE html> <html lang="en"> <head> <meta charset="utf-8"> <title>Error</title> </head> <body> <pre>Bad Request</pre> </body> </html>  HTTP_CODE:400|TIME:0.719608
+
+--- Authenticated /api/trpc/auth.me ---
+{"result":{"data":{"json":null}}} HTTP_CODE:200|TIME:0.791068
+
+--- Authenticated /api/trpc/recovery.overview ---
+{"error":{"json":{"message":"Please login (10001)","code":-32001,"data":{"code":"UNAUTHORIZED","httpStatus":401,"path":"recovery.overview"}}}} HTTP_CODE:401|TIME:0.701104
+

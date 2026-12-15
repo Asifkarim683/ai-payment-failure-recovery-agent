@@ -1,0 +1,147 @@
+﻿=== CLEAN CLONE CHECK / TEST / BUILD (2026-12-15T11:34:14.9401734+05:30) ===
+--- STEP: pnpm check ---
+
+> payment-recovery-agent@1.0.0 check C:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone
+> tsc --noEmit
+
+EXIT_CODE: 0
+--- STEP: pnpm test ---
+
+> payment-recovery-agent@1.0.0 test C:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone[39m
+
+ [32m✓[39m server/recovery.logic.test.ts [2m([22m[2m15 tests[22m[2m)[22m[90m 25[2mms[22m[39m
+cmd : [90mstderr[2m | server/ai.service.test.ts[2m > [22m[2mAI Service (Google Gemini)[2m > [22m[2mgenerates 
+AI multi-signal diagnosis with confidence and root cause
+At line:10 char:1
++ cmd /c "npx --yes pnpm test" 2>&1 | Out-File -Append -Encoding utf8 $ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([90mstderr[2m... and root cause:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[22m[39m[AI Diagnosis Fallback] Error: GEMINI_API_KEY is not configured.
+    at callGemini 
+[90m(C:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone\[39mserver\ai.service.ts:37:11[90m)[39m
+    at Module.generateAIDiagnosis 
+[90m(C:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone\[39mserver\ai.service.ts:132:23[90m)[39m
+    at [90mC:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone\[39mserver\ai.service.test.ts:41:26
+    at [90mfile:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@vitest+run
+ner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:146:14
+    at [90mfile:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@vitest+run
+ner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:533:11
+    at runWithTimeout [90m(file:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm
+[24m/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:39:7[90m)[39m
+    at runTest [90m(file:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@v
+itest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1056:17[90m)[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+    at runSuite [90m(file:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@
+vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1205:15[90m)[39m
+    at runSuite [90m(file:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@
+vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1205:15[90m)[39m
+
+[90mstderr[2m | server/ai.service.test.ts[2m > [22m[2mAI Service (Google Gemini)[2m > [22m[2minteracts with AI 
+Finance Copilot
+[22m[39m[Copilot Error] Error: GEMINI_API_KEY is not configured.
+    at callGemini 
+[90m(C:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone\[39mserver\ai.service.ts:37:11[90m)[39m
+    at Module.chatWithFinanceCopilot 
+[90m(C:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone\[39mserver\ai.service.ts:277:23[90m)[39m
+    at [90mC:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone\[39mserver\ai.service.test.ts:66:32
+    at [90mfile:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@vitest+run
+ner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:146:14
+    at [90mfile:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@vitest+run
+ner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:533:11
+    at runWithTimeout [90m(file:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm
+[24m/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:39:7[90m)[39m
+    at runTest [90m(file:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@v
+itest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1056:17[90m)[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+    at runSuite [90m(file:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@
+vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1205:15[90m)[39m
+    at runSuite [90m(file:///C:/Users/asifk/AppData/Local/Temp/eval-recoverly-clone/[39mnode_modules/[4m.pnpm[24m/@
+vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1205:15[90m)[39m
+
+ [32m✓[39m server/ai.service.test.ts [2m([22m[2m4 tests[22m[2m)[22m[90m 127[2mms[22m[39m
+ [32m✓[39m server/execution.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 13[2mms[22m[39m
+[90mstdout[2m | server/auth.login.test.ts
+[22m[39m[OAuth] Initialized with baseURL: 
+
+[90mstderr[2m | server/auth.login.test.ts
+[22m[39m[OAuth] ERROR: OAUTH_SERVER_URL is not configured! Set OAUTH_SERVER_URL environment variable.
+
+[90mstdout[2m | server/auth.logout.test.ts
+[22m[39m[OAuth] Initialized with baseURL: 
+
+[90mstderr[2m | server/auth.logout.test.ts
+[22m[39m[OAuth] ERROR: OAUTH_SERVER_URL is not configured! Set OAUTH_SERVER_URL environment variable.
+
+[90mstdout[2m | server/recovery.approval.test.ts
+[22m[39m[OAuth] Initialized with baseURL: 
+
+[90mstderr[2m | server/recovery.approval.test.ts
+[22m[39m[OAuth] ERROR: OAUTH_SERVER_URL is not configured! Set OAUTH_SERVER_URL environment variable.
+
+ [32m✓[39m server/recovery.approval.test.ts [2m([22m[2m1 test[22m[2m)[22m[90m 11[2mms[22m[39m
+ [32m✓[39m server/auth.logout.test.ts [2m([22m[2m1 test[22m[2m)[22m[90m 16[2mms[22m[39m
+ [32m✓[39m server/auth.login.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 31[2mms[22m[39m
+ [32m✓[39m server/webhooks.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 97[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m      Tests [22m [1m[32m27 passed[39m[22m[90m (27)[39m
+[2m   Start at [22m 11:34:57
+[2m   Duration [22m 9.70s[2m (transform 2.08s, setup 0ms, collect 31.42s, tests 320ms, environment 4ms, prepare 7.37s)[22m
+
+EXIT_CODE: 0
+--- STEP: pnpm build ---
+
+> payment-recovery-agent@1.0.0 build C:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone
+> vite build && esbuild server/_core/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist && esbuild server/vercel.ts --platform=node --packages=external --bundle --format=esm --outfile=api/index.js
+
+[36mvite v7.1.9 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 1780 modules transformed.
+rendering chunks...
+computing gzip size...
+[2m../dist/public/[22m[32mindex.html                 [39m[1m[2m  0.79 kB[22m[1m[22m[2m │ gzip:   0.44 kB[22m
+[2m../dist/public/[22m[35massets/index-Bea-940v.css  [39m[1m[2m140.16 kB[22m[1m[22m[2m │ gzip:  23.90 kB[22m
+[2m../dist/public/[22m[36massets/index-Bc79WTC0.js   [39m[1m[33m990.40 kB[39m[22m[2m │ gzip: 241.83 kB[22m
+cmd : [33m
+At line:14 char:1
++ cmd /c "npx --yes pnpm build" 2>&1 | Out-File -Append -Encoding utf8  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: 
+https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 5.42s[39m
+
+  dist\index.js  79.8kb
+
+Done in 376ms
+
+  api\index.js  76.2kb
+
+Done in 24ms
+EXIT_CODE: 0
+--- STEP: pnpm dev (Windows cmd test) ---
+
+> payment-recovery-agent@1.0.0 dev C:\Users\asifk\AppData\Local\Temp\eval-recoverly-clone
+> NODE_ENV=development tsx watch server/_core/index.ts
+
+cmd : 'NODE_ENV' is not recognized as an internal or external command,
+At line:18 char:1
++ cmd /c "npx --yes pnpm dev" 2>&1 | Out-File -Append -Encoding utf8 $r ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('NODE_ENV' is n...ternal command,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+operable program or batch file.
+ ELIFECYCLE  Command failed with exit code 1.
+EXIT_CODE: 1

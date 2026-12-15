@@ -1,0 +1,119 @@
+﻿
+> payment-recovery-agent@1.0.0 check D:\SELF\Payment Recovery Agent\payment-recovery-agent
+> tsc --noEmit
+
+
+> payment-recovery-agent@1.0.0 test D:\SELF\Payment Recovery Agent\payment-recovery-agent
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mD:/SELF/Payment Recovery Agent/payment-recovery-agent[39m
+
+cmd : [90mstderr[2m | server/ai.service.test.ts[2m > [22m[2mAI Service (Google Gemini)[2m > [22m[2mgenerates 
+AI multi-signal diagnosis with confidence and root cause
+At line:1 char:182
++ ... ery-agent"; cmd /c "npx --yes pnpm check && npx --yes pnpm test && np ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([90mstderr[2m... and root cause:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[22m[39m[AI Diagnosis Fallback] Error: GEMINI_API_KEY is not configured.
+    at callGemini [90m(D:\SELF\Payment Recovery 
+Agent\payment-recovery-agent\[39mserver\ai.service.ts:37:11[90m)[39m
+    at Module.generateAIDiagnosis [90m(D:\SELF\Payment Recovery 
+Agent\payment-recovery-agent\[39mserver\ai.service.ts:133:23[90m)[39m
+    at [90mD:\SELF\Payment Recovery Agent\payment-recovery-agent\[39mserver\ai.service.test.ts:41:26
+    at [90mfile:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24m/@vitest+
+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:146:14
+    at [90mfile:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24m/@vitest+
+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:533:11
+    at runWithTimeout [90m(file:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pn
+pm[24m/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:39:7[90m)[39m
+    at runTest [90m(file:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24m
+/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1056:17[90m)[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+    at runSuite [90m(file:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24
+m/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1205:15[90m)[39m
+    at runSuite [90m(file:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24
+m/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1205:15[90m)[39m
+
+[90mstderr[2m | server/ai.service.test.ts[2m > [22m[2mAI Service (Google Gemini)[2m > [22m[2minteracts with AI 
+Finance Copilot
+[22m[39m[Copilot Error] Error: GEMINI_API_KEY is not configured.
+    at callGemini [90m(D:\SELF\Payment Recovery 
+Agent\payment-recovery-agent\[39mserver\ai.service.ts:37:11[90m)[39m
+    at Module.chatWithFinanceCopilot [90m(D:\SELF\Payment Recovery 
+Agent\payment-recovery-agent\[39mserver\ai.service.ts:278:23[90m)[39m
+    at [90mD:\SELF\Payment Recovery Agent\payment-recovery-agent\[39mserver\ai.service.test.ts:66:32
+    at [90mfile:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24m/@vitest+
+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:146:14
+    at [90mfile:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24m/@vitest+
+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:533:11
+    at runWithTimeout [90m(file:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pn
+pm[24m/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:39:7[90m)[39m
+    at runTest [90m(file:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24m
+/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1056:17[90m)[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+    at runSuite [90m(file:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24
+m/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1205:15[90m)[39m
+    at runSuite [90m(file:///D:/SELF/Payment%20Recovery%20Agent/payment-recovery-agent/[39mnode_modules/[4m.pnpm[24
+m/@vitest+runner@2.1.9/node_modules/[4m@vitest/runner[24m/dist/index.js:1205:15[90m)[39m
+
+ [32m✓[39m server/ai.service.test.ts [2m([22m[2m4 tests[22m[2m)[22m[90m 35[2mms[22m[39m
+ [32m✓[39m server/recovery.logic.test.ts [2m([22m[2m15 tests[22m[2m)[22m[90m 10[2mms[22m[39m
+ [32m✓[39m server/execution.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 3[2mms[22m[39m
+ [32m✓[39m server/webhooks.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 23[2mms[22m[39m
+[90mstdout[2m | server/auth.login.test.ts
+[22m[39m[OAuth] Initialized with baseURL: 
+
+[90mstdout[2m | server/auth.logout.test.ts
+[22m[39m[OAuth] Initialized with baseURL: 
+
+[90mstderr[2m | server/auth.login.test.ts
+[22m[39m[OAuth] ERROR: OAUTH_SERVER_URL is not configured! Set OAUTH_SERVER_URL environment variable.
+
+[90mstderr[2m | server/auth.logout.test.ts
+[22m[39m[OAuth] ERROR: OAUTH_SERVER_URL is not configured! Set OAUTH_SERVER_URL environment variable.
+
+[90mstdout[2m | server/recovery.approval.test.ts
+[22m[39m[OAuth] Initialized with baseURL: 
+
+[90mstderr[2m | server/recovery.approval.test.ts
+[22m[39m[OAuth] ERROR: OAUTH_SERVER_URL is not configured! Set OAUTH_SERVER_URL environment variable.
+
+ [32m✓[39m server/recovery.approval.test.ts [2m([22m[2m1 test[22m[2m)[22m[90m 4[2mms[22m[39m
+ [32m✓[39m server/auth.logout.test.ts [2m([22m[2m1 test[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m server/auth.login.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 8[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m      Tests [22m [1m[32m27 passed[39m[22m[90m (27)[39m
+[2m   Start at [22m 11:59:32
+[2m   Duration [22m 2.16s[2m (transform 415ms, setup 0ms, collect 6.60s, tests 87ms, environment 2ms, prepare 1.87s)[22m
+
+
+> payment-recovery-agent@1.0.0 build D:\SELF\Payment Recovery Agent\payment-recovery-agent
+> vite build && esbuild server/_core/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist && esbuild server/vercel.ts --platform=node --packages=external --bundle --format=esm --outfile=api/index.js
+
+[36mvite v7.1.9 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 1780 modules transformed.
+rendering chunks...
+computing gzip size...
+[2m../dist/public/[22m[32mindex.html                 [39m[1m[2m  0.78 kB[22m[1m[22m[2m │ gzip:   0.44 kB[22m
+[2m../dist/public/[22m[35massets/index-Bea-940v.css  [39m[1m[2m140.16 kB[22m[1m[22m[2m │ gzip:  23.90 kB[22m
+[2m../dist/public/[22m[36massets/index-Dkoqc6i2.js   [39m[1m[33m989.42 kB[39m[22m[2m │ gzip: 241.78 kB[22m
+[33m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: 
+https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 4.36s[39m
+
+  dist\index.js  79.9kb
+
+Done in 7ms
+
+  api\index.js  76.2kb
+
+Done in 7ms

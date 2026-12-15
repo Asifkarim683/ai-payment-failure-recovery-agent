@@ -1,0 +1,620 @@
+{
+  "meta": {
+    "seed": 20261215,
+    "synthetic": true,
+    "totalEvents": 60,
+    "classes": [
+      "insufficient_funds",
+      "otp_abandoned",
+      "timeout",
+      "expired_card",
+      "do_not_honor",
+      "cart_abandoned"
+    ],
+    "perClassCount": 10,
+    "generatedAt": "2026-12-15T06:08:00Z",
+    "description": "Fixed seeded synthetic payment failure benchmark (60 events, 10 per class) combining canonical gateway codes and realistic non-canonical Stripe/Razorpay/custom variants. Created prior to running evaluation."
+  },
+  "events": [
+    {
+      "id": "eval_evt_001",
+      "provider": "stripe",
+      "merchantName": "Morrow Health",
+      "amount": 20200,
+      "attemptCount": 0,
+      "declineCode": "insufficient_funds",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Canonical Stripe insufficient_funds"
+    },
+    {
+      "id": "eval_evt_002",
+      "provider": "stripe",
+      "merchantName": "Arc & Pine Studio",
+      "amount": 17300,
+      "attemptCount": 2,
+      "declineCode": "card_velocity_exceeded",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Stripe velocity/limit exceeded"
+    },
+    {
+      "id": "eval_evt_003",
+      "provider": "razorpay",
+      "merchantName": "Cedar & Co.",
+      "amount": 13350,
+      "attemptCount": 1,
+      "declineCode": "low_balance",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Razorpay low_balance variant"
+    },
+    {
+      "id": "eval_evt_004",
+      "provider": "razorpay",
+      "merchantName": "Kiteworks SaaS",
+      "amount": 20600,
+      "attemptCount": 2,
+      "declineCode": "BAD_REQUEST_INSUFFICIENT_FUNDS",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Razorpay uppercase error code"
+    },
+    {
+      "id": "eval_evt_005",
+      "provider": "custom",
+      "merchantName": "Cedar & Co.",
+      "amount": 11650,
+      "attemptCount": 0,
+      "declineCode": "insufficient_balance_in_account",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Custom insufficient balance text"
+    },
+    {
+      "id": "eval_evt_006",
+      "provider": "stripe",
+      "merchantName": "Hearthside Goods",
+      "amount": 8300,
+      "attemptCount": 1,
+      "declineCode": "withdrawal_count_limit_exceeded",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Daily balance/withdrawal cap"
+    },
+    {
+      "id": "eval_evt_007",
+      "provider": "razorpay",
+      "merchantName": "Morrow Health",
+      "amount": 8250,
+      "attemptCount": 2,
+      "declineCode": "PAYMENT_FAILED_BALANCE_LOW",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Non-substring balance low variant"
+    },
+    {
+      "id": "eval_evt_008",
+      "provider": "custom",
+      "merchantName": "Cedar & Co.",
+      "amount": 3550,
+      "attemptCount": 1,
+      "declineCode": "nsf_decline",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Industry abbreviation NSF (non-sufficient funds)"
+    },
+    {
+      "id": "eval_evt_009",
+      "provider": "stripe",
+      "merchantName": "Northstar Learning",
+      "amount": 15800,
+      "attemptCount": 2,
+      "declineCode": "credit_limit_reached",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Credit limit exhausted"
+    },
+    {
+      "id": "eval_evt_010",
+      "provider": "custom",
+      "merchantName": "Northstar Learning",
+      "amount": 3300,
+      "attemptCount": 2,
+      "declineCode": "insufficient_funds",
+      "trueRootCause": "insufficient_funds",
+      "notes": "Canonical custom insufficient_funds"
+    },
+    {
+      "id": "eval_evt_011",
+      "provider": "razorpay",
+      "merchantName": "Cedar & Co.",
+      "amount": 12800,
+      "attemptCount": 1,
+      "declineCode": "otp_abandoned",
+      "trueRootCause": "otp_abandoned",
+      "notes": "Canonical Razorpay OTP drop"
+    },
+    {
+      "id": "eval_evt_012",
+      "provider": "stripe",
+      "merchantName": "Vanguard Media",
+      "amount": 5200,
+      "attemptCount": 0,
+      "declineCode": "authentication_required",
+      "trueRootCause": "otp_abandoned",
+      "notes": "Stripe 3DS authentication_required"
+    },
+    {
+      "id": "eval_evt_013",
+      "provider": "stripe",
+      "merchantName": "Cedar & Co.",
+      "amount": 15650,
+      "attemptCount": 1,
+      "declineCode": "cardholder_action_required",
+      "trueRootCause": "otp_abandoned",
+      "notes": "Stripe 3DS challenge incomplete"
+    },
+    {
+      "id": "eval_evt_014",
+      "provider": "razorpay",
+      "merchantName": "Vanguard Media",
+      "amount": 2950,
+      "attemptCount": 1,
+      "declineCode": "user_dropped",
+      "trueRootCause": "otp_abandoned",
+      "notes": "Razorpay modal dropped by user"
+    },
+    {
+      "id": "eval_evt_015",
+      "provider": "custom",
+      "merchantName": "Lumen Events",
+      "amount": 11950,
+      "attemptCount": 0,
+      "declineCode": "3ds_challenge_incomplete",
+      "trueRootCause": "otp_abandoned",
+      "notes": "3DS challenge dropped"
+    },
+    {
+      "id": "eval_evt_016",
+      "provider": "razorpay",
+      "merchantName": "Vanguard Media",
+      "amount": 17300,
+      "attemptCount": 2,
+      "declineCode": "OTP_VERIFICATION_FAILED_BY_USER",
+      "trueRootCause": "otp_abandoned",
+      "notes": "OTP verification error"
+    },
+    {
+      "id": "eval_evt_017",
+      "provider": "stripe",
+      "merchantName": "Kiteworks SaaS",
+      "amount": 22100,
+      "attemptCount": 1,
+      "declineCode": "three_d_secure_redirect_abandoned",
+      "trueRootCause": "otp_abandoned",
+      "notes": "3DS redirect abandoned"
+    },
+    {
+      "id": "eval_evt_018",
+      "provider": "custom",
+      "merchantName": "Vanguard Media",
+      "amount": 11000,
+      "attemptCount": 1,
+      "declineCode": "two_factor_timeout_user_cancel",
+      "trueRootCause": "otp_abandoned",
+      "notes": "2FA user cancellation"
+    },
+    {
+      "id": "eval_evt_019",
+      "provider": "razorpay",
+      "merchantName": "Vanguard Media",
+      "amount": 19950,
+      "attemptCount": 2,
+      "declineCode": "PIN_OR_OTP_NOT_ENTERED",
+      "trueRootCause": "otp_abandoned",
+      "notes": "OTP not submitted"
+    },
+    {
+      "id": "eval_evt_020",
+      "provider": "custom",
+      "merchantName": "Northstar Learning",
+      "amount": 13000,
+      "attemptCount": 0,
+      "declineCode": "acs_challenge_dropped",
+      "trueRootCause": "otp_abandoned",
+      "notes": "Issuer ACS 3DS challenge abandoned"
+    },
+    {
+      "id": "eval_evt_021",
+      "provider": "custom",
+      "merchantName": "Northstar Learning",
+      "amount": 21800,
+      "attemptCount": 1,
+      "declineCode": "timeout",
+      "trueRootCause": "timeout",
+      "notes": "Canonical timeout"
+    },
+    {
+      "id": "eval_evt_022",
+      "provider": "razorpay",
+      "merchantName": "Vanguard Media",
+      "amount": 2300,
+      "attemptCount": 0,
+      "declineCode": "gateway_timeout",
+      "trueRootCause": "timeout",
+      "notes": "Gateway timeout"
+    },
+    {
+      "id": "eval_evt_023",
+      "provider": "stripe",
+      "merchantName": "Lumen Events",
+      "amount": 2150,
+      "attemptCount": 1,
+      "declineCode": "processing_error",
+      "trueRootCause": "timeout",
+      "notes": "Stripe transient processing error"
+    },
+    {
+      "id": "eval_evt_024",
+      "provider": "razorpay",
+      "merchantName": "Cedar & Co.",
+      "amount": 14550,
+      "attemptCount": 0,
+      "declineCode": "BANK_DOWN_RETRY_LATER",
+      "trueRootCause": "timeout",
+      "notes": "Bank downtime"
+    },
+    {
+      "id": "eval_evt_025",
+      "provider": "custom",
+      "merchantName": "Hearthside Goods",
+      "amount": 14450,
+      "attemptCount": 2,
+      "declineCode": "network_error",
+      "trueRootCause": "timeout",
+      "notes": "Network error"
+    },
+    {
+      "id": "eval_evt_026",
+      "provider": "stripe",
+      "merchantName": "Cedar & Co.",
+      "amount": 15150,
+      "attemptCount": 0,
+      "declineCode": "try_again_later",
+      "trueRootCause": "timeout",
+      "notes": "Transient issuer busy code"
+    },
+    {
+      "id": "eval_evt_027",
+      "provider": "razorpay",
+      "merchantName": "Cedar & Co.",
+      "amount": 20000,
+      "attemptCount": 1,
+      "declineCode": "GATEWAY_504_NO_RESPONSE",
+      "trueRootCause": "timeout",
+      "notes": "504 gateway drop without 'timeout' substring"
+    },
+    {
+      "id": "eval_evt_028",
+      "provider": "custom",
+      "merchantName": "Arc & Pine Studio",
+      "amount": 1650,
+      "attemptCount": 2,
+      "declineCode": "issuer_switch_unreachable",
+      "trueRootCause": "timeout",
+      "notes": "Bank switch connectivity failure"
+    },
+    {
+      "id": "eval_evt_029",
+      "provider": "stripe",
+      "merchantName": "Morrow Health",
+      "amount": 2150,
+      "attemptCount": 2,
+      "declineCode": "lock_timeout",
+      "trueRootCause": "timeout",
+      "notes": "Stripe lock timeout"
+    },
+    {
+      "id": "eval_evt_030",
+      "provider": "razorpay",
+      "merchantName": "Morrow Health",
+      "amount": 10250,
+      "attemptCount": 0,
+      "declineCode": "npci_upi_switch_down",
+      "trueRootCause": "timeout",
+      "notes": "UPI switch temporary outage"
+    },
+    {
+      "id": "eval_evt_031",
+      "provider": "stripe",
+      "merchantName": "Kiteworks SaaS",
+      "amount": 14050,
+      "attemptCount": 2,
+      "declineCode": "expired_card",
+      "trueRootCause": "expired_card",
+      "notes": "Canonical Stripe expired_card"
+    },
+    {
+      "id": "eval_evt_032",
+      "provider": "custom",
+      "merchantName": "Arc & Pine Studio",
+      "amount": 12550,
+      "attemptCount": 0,
+      "declineCode": "invalid_expiry",
+      "trueRootCause": "expired_card",
+      "notes": "Invalid expiry date"
+    },
+    {
+      "id": "eval_evt_033",
+      "provider": "razorpay",
+      "merchantName": "Hearthside Goods",
+      "amount": 9200,
+      "attemptCount": 2,
+      "declineCode": "CARD_EXPIRED_ERR",
+      "trueRootCause": "expired_card",
+      "notes": "Razorpay expired card error"
+    },
+    {
+      "id": "eval_evt_034",
+      "provider": "stripe",
+      "merchantName": "Arc & Pine Studio",
+      "amount": 11550,
+      "attemptCount": 0,
+      "declineCode": "card_has_expired",
+      "trueRootCause": "expired_card",
+      "notes": "Card has expired message"
+    },
+    {
+      "id": "eval_evt_035",
+      "provider": "custom",
+      "merchantName": "Cedar & Co.",
+      "amount": 17400,
+      "attemptCount": 2,
+      "declineCode": "expiry_date_passed",
+      "trueRootCause": "expired_card",
+      "notes": "Expiry passed without 'expired' substring"
+    },
+    {
+      "id": "eval_evt_036",
+      "provider": "razorpay",
+      "merchantName": "Kiteworks SaaS",
+      "amount": 8300,
+      "attemptCount": 0,
+      "declineCode": "INVALID_EXPIRY_MONTH_YEAR",
+      "trueRootCause": "expired_card",
+      "notes": "Invalid expiry month/year"
+    },
+    {
+      "id": "eval_evt_037",
+      "provider": "stripe",
+      "merchantName": "Northstar Learning",
+      "amount": 10150,
+      "attemptCount": 1,
+      "declineCode": "expired_payment_token",
+      "trueRootCause": "expired_card",
+      "notes": "Expired card/token"
+    },
+    {
+      "id": "eval_evt_038",
+      "provider": "custom",
+      "merchantName": "Morrow Health",
+      "amount": 11800,
+      "attemptCount": 1,
+      "declineCode": "past_validity_date_card",
+      "trueRootCause": "expired_card",
+      "notes": "Card past validity date"
+    },
+    {
+      "id": "eval_evt_039",
+      "provider": "razorpay",
+      "merchantName": "Cedar & Co.",
+      "amount": 7950,
+      "attemptCount": 0,
+      "declineCode": "EXPIRY_CHECK_FAILED",
+      "trueRootCause": "expired_card",
+      "notes": "Expiry check failed"
+    },
+    {
+      "id": "eval_evt_040",
+      "provider": "custom",
+      "merchantName": "Northstar Learning",
+      "amount": 2150,
+      "attemptCount": 2,
+      "declineCode": "expired_card",
+      "trueRootCause": "expired_card",
+      "notes": "Canonical custom expired_card"
+    },
+    {
+      "id": "eval_evt_041",
+      "provider": "stripe",
+      "merchantName": "Cedar & Co.",
+      "amount": 2100,
+      "attemptCount": 2,
+      "declineCode": "do_not_honor",
+      "trueRootCause": "do_not_honor",
+      "notes": "Canonical Stripe do_not_honor"
+    },
+    {
+      "id": "eval_evt_042",
+      "provider": "stripe",
+      "merchantName": "Kiteworks SaaS",
+      "amount": 1800,
+      "attemptCount": 1,
+      "declineCode": "generic_decline",
+      "trueRootCause": "do_not_honor",
+      "notes": "Generic issuer decline"
+    },
+    {
+      "id": "eval_evt_043",
+      "provider": "razorpay",
+      "merchantName": "Hearthside Goods",
+      "amount": 6250,
+      "attemptCount": 1,
+      "declineCode": "BAD_REQUEST_PAYMENT_DECLINED_BY_BANK",
+      "trueRootCause": "do_not_honor",
+      "notes": "Generic bank decline"
+    },
+    {
+      "id": "eval_evt_044",
+      "provider": "stripe",
+      "merchantName": "Cedar & Co.",
+      "amount": 9550,
+      "attemptCount": 0,
+      "declineCode": "fraudulent",
+      "trueRootCause": "do_not_honor",
+      "notes": "Issuer suspected fraud / hard decline"
+    },
+    {
+      "id": "eval_evt_045",
+      "provider": "custom",
+      "merchantName": "Vanguard Media",
+      "amount": 18300,
+      "attemptCount": 1,
+      "declineCode": "issuer_declined_transaction",
+      "trueRootCause": "do_not_honor",
+      "notes": "Generic issuer refusal"
+    },
+    {
+      "id": "eval_evt_046",
+      "provider": "stripe",
+      "merchantName": "Kiteworks SaaS",
+      "amount": 21550,
+      "attemptCount": 1,
+      "declineCode": "transaction_not_allowed",
+      "trueRootCause": "do_not_honor",
+      "notes": "Card restriction / do not honor"
+    },
+    {
+      "id": "eval_evt_047",
+      "provider": "razorpay",
+      "merchantName": "Arc & Pine Studio",
+      "amount": 6150,
+      "attemptCount": 2,
+      "declineCode": "RISK_CHECK_BLOCKED",
+      "trueRootCause": "do_not_honor",
+      "notes": "Bank risk block"
+    },
+    {
+      "id": "eval_evt_048",
+      "provider": "custom",
+      "merchantName": "Kiteworks SaaS",
+      "amount": 4300,
+      "attemptCount": 1,
+      "declineCode": "call_issuer",
+      "trueRootCause": "do_not_honor",
+      "notes": "Refer to card issuer"
+    },
+    {
+      "id": "eval_evt_049",
+      "provider": "stripe",
+      "merchantName": "Kiteworks SaaS",
+      "amount": 2750,
+      "attemptCount": 0,
+      "declineCode": "restricted_card",
+      "trueRootCause": "do_not_honor",
+      "notes": "Restricted card decline"
+    },
+    {
+      "id": "eval_evt_050",
+      "provider": "custom",
+      "merchantName": "Morrow Health",
+      "amount": 3650,
+      "attemptCount": 0,
+      "declineCode": "do_not_honor",
+      "trueRootCause": "do_not_honor",
+      "notes": "Canonical custom do_not_honor"
+    },
+    {
+      "id": "eval_evt_051",
+      "provider": "custom",
+      "merchantName": "Lumen Events",
+      "amount": 5250,
+      "attemptCount": 1,
+      "declineCode": "cart_abandoned",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Canonical cart_abandoned"
+    },
+    {
+      "id": "eval_evt_052",
+      "provider": "custom",
+      "merchantName": "Kiteworks SaaS",
+      "amount": 11550,
+      "attemptCount": 2,
+      "declineCode": "checkout_dropped",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Checkout dropped"
+    },
+    {
+      "id": "eval_evt_053",
+      "provider": "stripe",
+      "merchantName": "Morrow Health",
+      "amount": 2150,
+      "attemptCount": 1,
+      "declineCode": "checkout_session_expired",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Stripe Checkout session expired before pay"
+    },
+    {
+      "id": "eval_evt_054",
+      "provider": "razorpay",
+      "merchantName": "Vanguard Media",
+      "amount": 3150,
+      "attemptCount": 1,
+      "declineCode": "PAYMENT_PAGE_CLOSED_BY_CUSTOMER",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Customer closed payment sheet"
+    },
+    {
+      "id": "eval_evt_055",
+      "provider": "custom",
+      "merchantName": "Hearthside Goods",
+      "amount": 16300,
+      "attemptCount": 1,
+      "declineCode": "abandoned_before_method_select",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Abandoned before payment method selected"
+    },
+    {
+      "id": "eval_evt_056",
+      "provider": "stripe",
+      "merchantName": "Vanguard Media",
+      "amount": 17200,
+      "attemptCount": 0,
+      "declineCode": "intent_canceled_by_customer",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Customer canceled before submitting"
+    },
+    {
+      "id": "eval_evt_057",
+      "provider": "razorpay",
+      "merchantName": "Lumen Events",
+      "amount": 11100,
+      "attemptCount": 1,
+      "declineCode": "ORDER_DROPPED_NO_ATTEMPT",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Order created, no payment attempt"
+    },
+    {
+      "id": "eval_evt_058",
+      "provider": "custom",
+      "merchantName": "Lumen Events",
+      "amount": 19200,
+      "attemptCount": 1,
+      "declineCode": "session_idle_abandonment",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Idle checkout session abandonment"
+    },
+    {
+      "id": "eval_evt_059",
+      "provider": "custom",
+      "merchantName": "Cedar & Co.",
+      "amount": 19250,
+      "attemptCount": 0,
+      "declineCode": "user_exited_checkout_flow",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Exited checkout flow"
+    },
+    {
+      "id": "eval_evt_060",
+      "provider": "custom",
+      "merchantName": "Vanguard Media",
+      "amount": 2000,
+      "attemptCount": 0,
+      "declineCode": "cart_abandoned",
+      "trueRootCause": "cart_abandoned",
+      "notes": "Canonical duplicate sample with different merchant/amount"
+    }
+  ]
+}
